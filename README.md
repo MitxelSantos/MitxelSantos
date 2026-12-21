@@ -10,7 +10,7 @@ Ingeniero Electrónico. Construyo y opero la infraestructura y el software de un
 ## Lo que he construido
 
 **Dashboard SIHOS** · Python, Streamlit, MySQL
-Tablero de indicadores en tiempo real sobre la base de datos de historia clínica del hospital (más de 1.200 tablas, acceso de solo lectura). Módulos de gerencia, atención, facturación, cartera, glosas, presupuesto y farmacia. Login por roles, bloqueo por intentos fallidos, caché y consultas en paralelo. Desplegado como servicio systemd detrás de Apache.
+Tablero de indicadores en tiempo real. Módulos de gerencia, atención, facturación, cartera, glosas, presupuesto y farmacia. Login por roles, bloqueo por intentos fallidos, caché y consultas en paralelo. Desplegado como servicio systemd detrás de Apache.
 
 **Infraestructura del hospital como código** · Python, PowerShell, Bash, Docker
 Repositorio con los scripts que operan la red: respaldo diario cifrado de las bases clínicas con copia en la nube y pruebas de restauración, VPN WireGuard por usuario sobre MikroTik, endurecimiento del servidor con iptables, diagnóstico automático de equipos y servidores, y una consola de monitoreo propia.
@@ -19,7 +19,7 @@ Repositorio con los scripts que operan la red: respaldo diario cifrado de las ba
 Clasificadores 3D (ResNet, VGG) y segmentación con U-Net sobre los conjuntos públicos LUNA16 y LNDb, con cubos de 16, 24 y 32 mm y aumento de datos.
 
 **Vigilancia de fiebre amarilla** · Python, Streamlit
-Tablero de vigilancia epidemiológica para la Secretaría de Salud del Tolima: casos humanos y epizootias, mapas interactivos y filtros por municipio.
+Tablero de vigilancia epidemiológica para la Secretaría de Salud del Tolima: casos humanos y epizootias, mapas interactivos y filtros por municipio y veredas.
 
 **Reportes regulatorios** · Python
 Generador de los archivos que el hospital reporta a los entes de control, con validación y corrección automática de formatos.
